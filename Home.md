@@ -2,7 +2,7 @@
 
 # Basic terminology
 ## Domain
-In this case Domain is some storage area which hold Adapter and its connection and provide access to data storage for your Entities defined ingiven Domain. Instance of Domain has specific Adapter and connection to one database. You can have more instaces of Domain created, each can have different Adapter or different database connection. 
+In this case Domain is some storage area which hold Adapter and its connection and provide access to data storage for your Entities defined in given Domain. Instance of Domain has specific Adapter and connection to one database. You can have more instances of Domain created, each can have different Adapter or different database connection. 
 
 ```javascript
 const $um = require("unimapperjs");
@@ -33,7 +33,7 @@ const User = domain.createEntity("User", {
 ```
 
 ## Unit of Work
-Unit of Work is something like transaction but it care about more Domains and Entities at once (it creates transaction for eg. MongoDB and MySQL at once). You work with your entities inside created unit of work, your work is tracked
+Unit of Work is something like transaction but it cares about more Domains and Entities at once (it creates transaction for eg. MongoDB and MySQL at once). You work with your entities inside created unit of work, your work is tracked
 and saved after you commit that or rolled back automatically if you not commit that.
 
 ```javascript
