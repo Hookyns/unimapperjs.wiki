@@ -3,13 +3,12 @@
 ## Static Methods
 - async insert(entity)
 - async remove(entity)
-- async find(expresion)
-- async findOne(expression)
-- async findById(expression)
+- async getAll() : Query
+- async getById(id) : Entity
 
 ## Instance Methods
-- select(...fields) - Creates new Object and copy selected fields
-- async save() - Will save tracked changes
+- select(...fields) : Object Creates new Object and copy selected fields
+- async save() Will save tracked changes
 
 ## Example
 ```javascript
