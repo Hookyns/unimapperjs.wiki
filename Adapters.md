@@ -85,7 +85,7 @@ class SomeAdapter {
 ```
 
 ## With Migrations
-```
+```javascript
 	/**
 	 * Return list with entity names
 	 * @returns {Array}
