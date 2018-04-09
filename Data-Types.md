@@ -7,6 +7,7 @@ Object returned by `require("unimapperjs")` contains property `type`. This prope
 - boolean
 - date
 - uuid
+- foreign
 
 This getters return new instances of Type and allow you to change behavior with method chaining.
 
@@ -42,3 +43,8 @@ This getters return new instances of Type and allow you to change behavior with 
 Uuid by RFC4122
 - unique() - tell that value must be unique
 - notPrimary() - in default Uuid is marked as primary
+
+## Foreign
+- constructor(entityName: string) - you must declare foreign as `foo = type.foreign("Foo")`
+- withForeign<TEntity>(field: ((map: TEntity) => any) | string) - creating *:1 relation, marking (number, uuid) field inside entity where this foreign type is
+- hasMany<TEntity>(foreignField: ((map: TEntity) => any) | string) - creating *:N relation, marking (number, uuid) field in related entity which points to this entity
