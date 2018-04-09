@@ -1,14 +1,15 @@
 # Entity
 
 ## Static Methods
-- async insert(entity)
-- async remove(entity)
+- async insert(entity: Entity)
+- async remove(entity: Entity)
 - async getAll() : Query
 - async getById(id) : Entity
 
 ## Instance Methods
 - select(...fields) : Object Creates new Object and copy selected fields
-- async save() Will save tracked changes
+- async save() Save tracked changes
+- mapFrom(data: Object) Map data from given Object into current entity instance.
 
 ##Declarations
 Entity can be declared in two ways. Object-like and class-like.
