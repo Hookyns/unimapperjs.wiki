@@ -1,5 +1,7 @@
 ### Welcome to the UniMapperJS wiki!
 
+To see some examples, go to test folder.
+
 # Basic terminology
 ## Domain
 In this case Domain is some storage area which hold Adapter and its connection and provide access to data storage for your Entities defined in given Domain. Instance of Domain has specific Adapter and connection to one database. You can have more instances of Domain created, each can have different Adapter or different database connection. 
