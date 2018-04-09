@@ -60,3 +60,7 @@ await $uow.create(async uow => {
 
 ## Adapter
 Adapter is some class which creates interface for your specific data storage. You can write adapter for whatever you want, you must just implement basic methods.
+
+
+## Navigation Property
+Navigation property is entity's lazy async property which targets to related entity/entities. It does just in time query when you ask for it and then store it inside entity instance.
