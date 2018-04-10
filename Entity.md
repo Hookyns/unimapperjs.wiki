@@ -11,7 +11,7 @@
 - async save() Save tracked changes
 - mapFrom(data: Object) Map data from given Object into current entity instance.
 
-##Declarations
+## Declarations
 Entity can be declared in two ways. Object-like and class-like.
 
 ### Object-like
