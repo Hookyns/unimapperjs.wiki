@@ -8,7 +8,7 @@ In this case Domain is some storage area which hold Adapter and its connection a
 
 ```javascript
 const $um = require("unimapperjs");
-const MySqlAdapter = require(...);
+const MySqlAdapter = require("unimapperjs/adapters/MySqlAdapter");
 const type = $um.type;
 
 // Domain creation - connect to MySQL
@@ -45,7 +45,7 @@ await $uow.create(async uow => {
     newUser.email = "john@smith.com";
     newUser.password = "f5sd4f5s4df54df48we79ra4sfd";
 
-    await uow.insert(newUser);
+    uow.insert(newUser);
 
     var secondUser = new User({
         name: "Jane",
@@ -54,9 +54,9 @@ await $uow.create(async uow => {
         income: 48465.48
     };
 
-    await uow.insert(secondUser);
+    uow.insert(secondUser);
 
-    uow.saveChanges(); // If not saveChanges() called, it's gonna be rolled back automatically.
+    await uow.saveChanges(); // If not saveChanges() called, it's gonna be rolled back automatically.
 });
 ```
 
